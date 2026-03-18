@@ -1,0 +1,59 @@
+{
+  "name": "lever-basic",
+  "steps": [
+    {
+      "action": "goto",
+      "value": "{job.url}"
+    },
+    {
+      "action": "wait_for",
+      "selector": "form"
+    },
+    {
+      "action": "extract_fields",
+      "value": "data/screenshots/{job.id}-lever-fields.json",
+      "optional": true
+    },
+    {
+      "action": "fill",
+      "selector": "input[name='name']",
+      "value": "{profile.first_name} {profile.last_name}"
+    },
+    {
+      "action": "fill",
+      "selector": "input[name='email']",
+      "value": "{profile.email}"
+    },
+    {
+      "action": "fill",
+      "selector": "input[name='phone']",
+      "value": "{profile.phone}",
+      "optional": true
+    },
+    {
+      "action": "upload",
+      "selector": "input[type='file']",
+      "value": "{profile.selected_assets.resume}"
+    },
+    {
+      "action": "fill",
+      "selector": "input[name='urls[LinkedIn]']",
+      "value": "{profile.fields.linkedin_url}",
+      "optional": true
+    },
+    {
+      "action": "screenshot",
+      "value": "data/screenshots/{job.id}-lever-before-submit.png"
+    },
+    {
+      "action": "pause_for_review",
+      "value": "Lever form is filled. Review the page, then press Enter to continue.",
+      "optional": true
+    },
+    {
+      "action": "click",
+      "selector": "button[type='submit']",
+      "optional": true
+    }
+  ]
+}

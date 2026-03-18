@@ -1,0 +1,76 @@
+{
+  "name": "greenhouse-basic",
+  "steps": [
+    {
+      "action": "goto",
+      "value": "{job.url}"
+    },
+    {
+      "action": "wait_for",
+      "selector": "#first_name"
+    },
+    {
+      "action": "extract_fields",
+      "value": "data/screenshots/{job.id}-greenhouse-fields.json",
+      "optional": true
+    },
+    {
+      "action": "fill",
+      "selector": "#first_name",
+      "value": "{profile.first_name}"
+    },
+    {
+      "action": "fill",
+      "selector": "#last_name",
+      "value": "{profile.last_name}"
+    },
+    {
+      "action": "fill",
+      "selector": "#email",
+      "value": "{profile.email}"
+    },
+    {
+      "action": "fill",
+      "selector": "#phone",
+      "value": "{profile.phone}",
+      "optional": true
+    },
+    {
+      "action": "upload",
+      "selector": "#resume",
+      "value": "{profile.selected_assets.resume}"
+    },
+    {
+      "action": "upload",
+      "selector": "#cover_letter",
+      "value": "{profile.assets.cover_letter}",
+      "optional": true
+    },
+    {
+      "action": "fill",
+      "selector": "#question_64071850",
+      "value": "{profile.fields.linkedin_url}",
+      "optional": true
+    },
+    {
+      "action": "fill",
+      "selector": "#question_64071851",
+      "value": "{profile.fields.city}, {profile.fields.state_region}, {profile.fields.country}",
+      "optional": true
+    },
+    {
+      "action": "screenshot",
+      "value": "data/screenshots/{job.id}-greenhouse-before-submit.png"
+    },
+    {
+      "action": "pause_for_review",
+      "value": "Greenhouse form is filled. Review the page, then press Enter to continue.",
+      "optional": true
+    },
+    {
+      "action": "click",
+      "selector": "button[type='submit']",
+      "optional": true
+    }
+  ]
+}

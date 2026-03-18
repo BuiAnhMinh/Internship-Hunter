@@ -1,0 +1,124 @@
+{
+  "first_name": "${APPLY_FIRST_NAME}",
+  "last_name": "${APPLY_LAST_NAME}",
+  "preferred_name": "Minh",
+  "email": "${APPLY_EMAIL}",
+  "phone": "${APPLY_PHONE}",
+  "address": {
+    "line1": "Room 102",
+    "line2": "62 Thackery Road",
+    "city": "Reservoir",
+    "state": "VIC",
+    "postcode": "3000",
+    "country": "Australia"
+  },
+  "links": {
+    "linkedin": "${APPLY_LINKEDIN}",
+    "github": "${APPLY_GITHUB}"
+  },
+  "work_authorization": {
+    "au": "Yes",
+    "needs_sponsorship": "No",
+    "citizenship_status": "Temporary graduate visa"
+  },
+  "education": {
+    "university": "Your University",
+    "degree": "Bachelor of Computer Science",
+    "major": "Computer Science",
+    "gpa": "",
+    "graduation_month": "11",
+    "graduation_year": "2027",
+    "graduation_date": "2027-11"
+  },
+  "preferences": {
+    "earliest_start_date": "2026-06-01",
+    "salary_expectation": "Prefer not to say",
+    "willing_to_relocate": "Yes",
+    "work_modes": [
+      "hybrid",
+      "on-site",
+      "remote"
+    ],
+    "notice_period": "Immediate"
+  },
+  "preferred_locations": [
+    "Melbourne",
+    "Victoria",
+    "Remote Australia"
+  ],
+  "target_keywords": [
+    "software engineer",
+    "software developer",
+    "backend",
+    "frontend",
+    "full stack",
+    "intern",
+    "graduate"
+  ],
+  "preferred_companies": [
+    "Canva",
+    "Atlassian",
+    "REA Group",
+    "Xero",
+    "Culture Amp",
+    "Telstra"
+  ],
+  "exclude_keywords": [
+    "senior",
+    "staff",
+    "principal",
+    "manager"
+  ],
+  "skills": [
+    "python",
+    "java",
+    "javascript",
+    "typescript",
+    "react",
+    "node",
+    "sql",
+    "aws",
+    "docker",
+    "git"
+  ],
+  "assets": {
+    "resume": "../assets/resume_general.pdf",
+    "resume_backend": "../assets/resume_backend.pdf",
+    "resume_fullstack": "../assets/resume_fullstack.pdf",
+    "cover_letter": "../assets/cover_letter.pdf",
+    "transcript": "../assets/transcript.pdf"
+  },
+  "resume_rules": [
+    {
+      "asset": "resume_backend",
+      "keywords": [
+        "backend",
+        "distributed systems",
+        "platform",
+        "api"
+      ]
+    },
+    {
+      "asset": "resume_fullstack",
+      "keywords": [
+        "frontend",
+        "full stack",
+        "react",
+        "web"
+      ]
+    }
+  ],
+  "question_bank": {
+    "why_company_short": "I want to work on products used at real scale while learning from strong engineering teams.",
+    "why_role_short": "This role matches my experience building software projects and my interest in backend and product engineering.",
+    "project_proud_of": "I built an automation tool that combined scraping, ranking, and workflow execution to reduce repetitive manual work."
+  },
+  "answers": {
+    "linkedin": "${APPLY_LINKEDIN}",
+    "github": "${APPLY_GITHUB}",
+    "work_authorization_au": "Yes",
+    "requires_sponsorship": "No",
+    "notice_period": "Immediate",
+    "previously_interviewed_here": "No"
+  }
+}

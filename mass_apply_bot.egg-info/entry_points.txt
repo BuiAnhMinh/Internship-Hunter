@@ -1,0 +1,2 @@
+[console_scripts]
+mass-apply-bot = mass_apply_bot.cli:main

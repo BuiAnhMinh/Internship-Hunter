@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "name": "cultureamp-greenhouse",
+      "kind": "greenhouse",
+      "identifier": "cultureamp",
+      "company": "Culture Amp",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "geniussports-greenhouse",
+      "kind": "greenhouse",
+      "identifier": "geniussports",
+      "company": "Genius Sports",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "vivi-greenhouse",
+      "kind": "greenhouse",
+      "identifier": "vivi",
+      "company": "Vivi",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "okta-greenhouse",
+      "kind": "greenhouse",
+      "identifier": "okta",
+      "company": "Okta",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "optiver-greenhouse",
+      "kind": "greenhouse",
+      "identifier": "optiverus",
+      "company": "Optiver",
+      "location_filters": ["Melbourne", "Victoria", "Sydney", "New South Wales", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "myob-lever",
+      "kind": "lever",
+      "identifier": "myob-2",
+      "company": "MYOB",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "theathletic-lever",
+      "kind": "lever",
+      "identifier": "theathletic",
+      "company": "The Athletic",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "dnb-lever",
+      "kind": "lever",
+      "identifier": "dnb",
+      "company": "Dun & Bradstreet",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "recordpoint-lever",
+      "kind": "lever",
+      "identifier": "recordpoint",
+      "company": "RecordPoint",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "objective-lever",
+      "kind": "lever",
+      "identifier": "objective",
+      "company": "Objective Corporation",
+      "location_filters": ["Melbourne", "Victoria", "Sydney", "New South Wales", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "kogan-lever",
+      "kind": "lever",
+      "identifier": "kogan",
+      "company": "Kogan.com",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote", "South Melbourne"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    },
+    {
+      "name": "octopus-lever",
+      "kind": "lever",
+      "identifier": "octopus",
+      "company": "Octopus Deploy",
+      "location_filters": ["Melbourne", "Victoria", "Australia", "Remote"],
+      "early_career_keywords": ["intern", "internship", "graduate", "grad", "junior", "entry level", "early career", "associate", "new grad", "student", "undergraduate", "university"],
+      "technical_keywords": ["software engineer", "software developer", "backend engineer", "backend developer", "frontend engineer", "frontend developer", "full stack", "full-stack", "web engineer", "application engineer", "platform engineer", "systems engineer", "product engineer", "site reliability engineer", "machine learning engineer", "ai engineer", "data engineer", "mobile engineer", "android engineer", "ios developer", "engineer", "developer", "technology graduate", "graduate program", "graduate programme", "tech graduate", "engineering graduate"],
+      "title_exclude_keywords": ["senior", "staff", "principal", "manager", "lead", "director", "head of", "architect", "vp", "vice president"],
+      "exclude_keywords": ["sales", "marketing", "account executive", "recruiter"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mass-apply-bot"
+version = "0.1.0"
+description = "Personal job discovery, tracking, and semi-automated application runner."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openpyxl>=3.1.5",
+  "playwright>=1.50.0",
+  "requests>=2.32.0",
+]
+
+[project.scripts]
+mass-apply-bot = "mass_apply_bot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mass_apply_bot*"]
